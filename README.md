@@ -8,6 +8,7 @@
 <div align="center">
 
 # 🎓 Galgotias University — 2026 Leaked Records Dataset - Hacked By Ovulndeveloper
+Download csv file release option auto update file check daily or after few days
 
 **A 49,000+ row structured extract of the 2026 applicant / student registry from `galgotiasuniversity.edu.in`.**
 
